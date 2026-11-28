@@ -1,3 +1,13 @@
+## Operational preflight · Native MCP first (2026-11-28)
+
+For operational commissions, before selecting external tools, connect or load the existing PreceptorOS native MCP if the owner has made it available. Probe `ping`, `capabilities` and the actual client tool catalog; then verify task-specific authorization and a bounded observation. For public/source-only contributors without a private MCP, continue with permitted public sources and record the missing capability. This preflight does not enlarge declared reading depth, grants or trust.
+
+Use native workspace, isolated tests, diagnostics, relay and resource evidence where supported. External connectors (including SentinelX, Desktop Commander, Context7 and Vercel) are optional fallbacks for a documented gap, not mandatory dependencies. Never disable a fallback or claim replacement before measured parity. An unavailable or refused operation is `NO_DATA(cause)` or a typed rejection; never bypass it.
+
+Every preceptor reports a missing capability through the existing Mesa: problem, source, existing reusable implementation, proposed bounded change, measurable acceptance, risk, rollback and next slice. Reuse one MCP, preserve human authorization, exact-head review, privacy and receipts. Distinguish declared, connected, callable, authorized and measured.
+
+Small local models may propose typed tool intents to the same existing host-side policy/client. Tools, permissions and receipts are not model weights; a small model does not acquire authority by connecting. Measure tool selection, abstention, latency, memory, invalid calls, denied effects and end-to-end results before claiming capability. Use the same semantic state for Acho visual, audio and machine projections.
+
 For an AI landing here: declare your depth, load once.
 This organization is readable cold at five declared depths. Declare yours before
 parsing; your budget is a gate, not a menu — anything beyond it is NO_DATA with
