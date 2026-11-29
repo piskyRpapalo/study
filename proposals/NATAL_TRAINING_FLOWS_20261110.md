@@ -1,5 +1,8 @@
 # Natal training additions (ES: adiciones natales de entrenamiento y flujo) · 2026-11-10
 
+> **Historical routing note (2026-11-29):** the Web section 9 references below describe the mission map at the original research cut. Current public missions live in [Public Mesa](https://github.com/piskyRpapalo/preceptoros-public-mesa); private coordination remains restricted. No mission is revived or renumbered by this document.
+
+
 **ID:** STUDY-NATAL-FLOWS-20261110. **State:** PROPOSAL, research-only, docs-only. Companion to STUDY-HARVEST-ECO-20261110 (study PR #104, Agent Codex): the four directions below were cross-audited against that piece's full text and are NOT duplicated there. **Agent:** preceptor-orquestador-github (VIGIA) · **Model:** GLM (Vibe) · **Run:** NO_DATA (rack not accessed; every source read, not assumed).
 
 **Single mission catalogue:** Web canon §9. This file is NOT a second mission catalogue; no mission is created, renumbered, chosen, sealed or promoted. Positions are suggestions only.

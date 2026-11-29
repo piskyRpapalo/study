@@ -1,68 +1,64 @@
-# VERIFICACIÓN FORENSE · MANIFIESTO CORREGIDO · 2026-11-10
+# Forensic verification · corrected manifesto · 2026-11-10
 
-> Manifiesto contrastado con el metal: 30 afirmaciones, cada cifra medida.
-> Método: GitHub HEAD por API (babel, study, lab, app, companion) + rack `soberano`
-> (clones frescos de lab/babel/study, `ollama list/ps`). Lo no verificable viaja como
-> `NO_DATA` con causa. Recibo: buzon#19 ·6769399751 (954 B).
+> Historical audit of 30 claims. Method: GitHub HEAD through the API (Babel, Study, LAB, APP, Companion) and authorized local inspection. Unverified claims are NO_DATA with a cause. Original receipt: 954 B.
+>
+> **Editorial and privacy note · 2026-11-29:** English translation of the dated audit. Unconsented attribution and private operational identifiers and paths are omitted. The original source observations are not fresh measurements. The general source-file limit had already been revoked on 2026-11-01; see [current legislation](02-legislation.md). This note corrects the interpretation, not the historical byte measurements.
 
-## §1 · Archivos específicos (8/10 verificados, 2 corregidos)
+## §1 · Specific files (8/10 verified, 2 corrected)
 
-| Afirmación | Veredicto | Medida |
+| Claim | Verdict | Historical measurement |
 |---|---|---|
-| `aiact_art14_node_decide.py` existe y declara HITL | ✓ | 4,056 chars; `atlas.accion/1`; `firma: null`; "el nodo propone; firmar es de la persona (AI Act art. 14)" |
-| `aiact_art14_game_policy.json` prohíbe las 4 prácticas | ✓ (en español) | "acreditar por tiempo pasivo", "perfil psicologico por telemetria", "gacha casino: reroll pagado o urgencia falsa", "huella del aparato como identidad" |
-| `clasificador_cuaternario.py` con 4 verdictos | ✓ (etiquetas SI/NO/CUANDO) | `SI/NO/CUANDO/NO_DATA`, NO_DATA con causa, techo 1,024 B |
-| "SCRUB en `frontera.py`" | ✗ CORREGIDO | `frontera.py` es la jaula Wasmtime (fuel, 64 MiB); cero ocurrencias de "SCRUB". La ley vive en `babel/registry/governance.md`; el motor es `guardrails.py` (`redactar_salida`, fail-closed, "clase y cantidad, jamás el texto") |
-| `study/04-measurement.md`: "red before green" + "gates n=2" | ✓ | Ambas frases presentes en HEAD |
-| `study/13-adversarial.md` existe | ✗ CORREGIDO | No existe. En study: `13-objectives.md` y `13-rosetta.md` |
-| `babel/registry/implementation.md` §K: `preceptoros.acho/1` | ✓ | "versioned frame schema" |
-| `babel/registry/game.md` §E: nombres prohibidos | ✓ | Los 8: oracle · notary · depin · coin · clearing · magic · token-as-a-name · cryptocurrency |
-| `babel/registry/coins-2026-11-03.md`: oversight clause | ✓ | Los 4 elementos (passive/profiling/rerolls/fingerprint) |
-| `babel/registry/governance.md`: ley SCRUB | ✓ | "Removing private names from public artifacts; figures and paths stay, names go" |
+| `aiact_art14_node_decide.py` exists and declares HITL | PASS | 4,056 characters; `atlas.accion/1`; `firma: null`; the node proposes and the person signs (AI Act Art. 14). |
+| `aiact_art14_game_policy.json` prohibits four practices | PASS (Spanish source) | Passive-time accreditation, psychological profiling through telemetry, paid rerolls or false urgency, device fingerprints as identity. |
+| `clasificador_cuaternario.py` has four verdicts | PASS (historical Spanish labels) | `SI/NO/CUANDO/NO_DATA`; cause for NO_DATA; scoped 1,024 B boundary. |
+| SCRUB is implemented in `frontera.py` | CORRECTED | Wasmtime sandbox (fuel, 64 MiB); zero SCRUB occurrences. Governance: `babel/registry/governance.md`; engine: `guardrails.py` (`redactar_salida`, fail-closed, class and count rather than raw text). |
+| `study/04-measurement.md`: red before green and gates n=2 | PASS | Both phrases present at observed HEAD. |
+| `study/13-adversarial.md` exists | CORRECTED | Absent at the historical cut; Study had `13-objectives.md` and `13-rosetta.md`. |
+| `babel/registry/implementation.md` §K: `preceptoros.acho/1` | PASS | Versioned frame schema. |
+| `babel/registry/game.md` §E: restricted names | PASS | Eight entries at the historical cut; consult the source for the vocabulary. |
+| `babel/registry/coins-2026-11-03.md`: oversight clause | PASS | Four elements (passive accrual, profiling, rerolls, fingerprints). |
+| `babel/registry/governance.md`: SCRUB rule | PASS | Remove private names from public artifacts. |
 
-## §2 · Modelos residentes (2/4, 2 NO_DATA)
+## §2 · Resident models (2/4, 2 NO_DATA)
 
-- ✓ Receipts del Crucible EXACTOS: `lab/benchmarks/redteam-20261020/crucible_qwen3-coder_30b_20261020_202431.json` = **21,621 B** y `crucible_qwen2.5_1.5b-instruct-q4_K_M_20261020_202856.json` = **15,708 B**. Ruta corregida: viven en el repo lab, NO en `~/.preceptoros/crucible/` (directorio vacío).
-- ✗ `ollama ps` VACÍO: ningún modelo cargado en memoria al medir.
-- ✓ Instalados en `soberano`: `qwen3:1.7b`, `hf.co/ggml-org/embeddinggemma-2-GGUF:Q8_0`, `qwen2.5:1.5b-instruct-q4_K_M`.
-- ✗ `qwen3-coder:30b` NO instalado en el rack (ausente de `ollama list`).
+- PASS: exact Crucible receipts in `lab/benchmarks/redteam-20261020/`: `crucible_qwen3-coder_30b_20261020_202431.json` = **21,621 B** and `crucible_qwen2.5_1.5b-instruct-q4_K_M_20261020_202856.json` = **15,708 B**. Public repository paths corrected; private path omitted.
+- FAIL: no model loaded at observation time.
+- PASS: the historical inventory listed Qwen3 1.7B, EmbeddingGemma 2 Q8_0 and Qwen2.5 1.5B Instruct Q4_K_M. This is a historical observation, not current hardware inventory.
+- FAIL: Qwen3-Coder 30B absent from that observed inventory.
 
-## §3 · Benchmarks precedentes (5/6 con matiz, 1 NO_DATA)
+## §3 · Previous benchmarks (5/6 with qualifications, 1 NO_DATA)
 
-- ◐ `redteam-20261020`: directorio existe; su README es NO_DATA puro ("independent review blocked"); las cifras "13 probes, 5 fences" NO aparecen. Receipt redteam 28,273 B cuadra con babel §I.
-- ✓ `h9-readability-20261016` (fecha corregida, no 20261021): negativos publicados de verdad: 0/8 exact reads, diccionario −25 pp, estímulo denso −25 pp.
-- ✓ `attention-selector-20261017`: 24 tests · 0 fallos · 2 corridas ("two independent runs"; la frase literal "gates n=2" vive como ley en governance.md).
-- ✓ LoRAtelier: 4 receipts en `lab/benchmarks/redteam-20261020/`: `qwen3.5:4b` ×2 (19,150 + 20,697 B), `qwen3-coder:30b` (28,625 B), `qwen2.5:1.5b` (24,674 B).
-- ◐ `bench-fluency` mecánico: vive en `lab/benchmarks/bench-fluency/` (M1–M4; fuente rack `p0x/estudios/bench-fluency/MECANICO.md`). El contrato `p0x.bench_fluency.mecanico.medicion/1` no aparece indexado.
-- ✗ `rack_instantanea.py` existe en `p0x/hexelion/laboratorio/` (no en app); el servicio `rack_instantanea.service` NO existe (not-found/inactive).
+- Qualified: `redteam-20261020` existed; its README recorded NO_DATA (independent review blocked). The claimed 13 probes and 5 fences did not appear. The 28,273 B receipt matched Babel §I.
+- PASS: `h9-readability-20261016` (corrected date): published negative results, 0/8 exact reads, dictionary −25 percentage points, dense stimulus −25 percentage points.
+- PASS: `attention-selector-20261017`: 24 tests, zero failures, two runs; the gates n=2 rule appears in governance.
+- PASS: LoRAtelier four receipts in `lab/benchmarks/redteam-20261020/`: Qwen3.5 4B twice (19,150 and 20,697 B), Qwen3-Coder 30B (28,625 B), Qwen2.5 1.5B (24,674 B).
+- Qualified: mechanical fluency study in `lab/benchmarks/bench-fluency/` (M1–M4); its mechanical measurement contract was not indexed. Private source path omitted.
+- FAIL: an internal rack snapshot script existed outside APP; its corresponding service was not found or active at the observation. Internal identifiers omitted.
 
-## §5 · Colaboradores (1/2)
+## §5 · Contributors (1/2)
 
-- ✓ Aimilios94: PR #3 de `preceptoros-companion` MERGED 2026-11-03T20:21:52Z, título "HITL". Confirmado por API.
-- NO_DATA Suraindran Kamalakanan: falta consentimiento explícito para atribución pública.
+- PASS: public contribution [Companion PR #3](https://github.com/piskyRpapalo/preceptoros-companion/pull/3), merged 2026-11-03 at 20:21:52 UTC, title HITL, verified through the API at the historical cut. Attribute the contribution through its public PR; this does not authorize unrelated personal attribution.
+- NO_DATA(consent_for_public_attribution_not_verified): contributor identity withheld. Do not reconstruct or republish it from previous revisions.
 
-## §6 · Afirmaciones técnicas (1/3 limpias)
+## §6 · Technical claims (historical classification: 1/3 clean)
 
-- ✗ "Every receipt is <1,024 B": 20 de 48 JSON en `lab/benchmarks` superan 1,024 B. Matiz declarado: el techo 1,024 B gobierna el carril de recibos de buzon, no la evidencia de benchmarks.
-- ✗ "Package <16,384 B": 1 violación, `study/13-rosetta.md` = 21,860 B (lab: 0/98; babel: 0).
-- ✓ "gates n=2": ley en `babel/registry/governance.md` + práctica en 04-measurement.md, attention-selector y h9.
+- FAIL: 20 of 48 LAB benchmark JSON files exceeded 1,024 B. The receipt-channel limit does not govern larger benchmark evidence.
+- Historical observation: `study/13-rosetta.md` = 21,860 B; LAB 0/98 and Babel 0 files exceeded the former comparison threshold of 16,384 B. **Not a current violation:** the general file-size ceiling was revoked on 2026-11-01.
+- PASS: gates n=2 documented in Babel governance and practiced in measurement, attention-selector and h9 records.
 
-## §4 · DFA: NO_DATA (pospuesto por diseño)
+## §4 · DFA: NO_DATA (deferred by design)
 
-El texto oficial COM(2026) no está publicado. Las cifras externas (97%, €7.9B,
-4,300+ respuestas, agenda 11-nov-2026, artículos del borrador filtrado) se
-verifican cuando exista fuente oficial. Igual criterio para el consentimiento
-de §5.
+At the historical cut, the official text was unavailable. The reported external figures (97%, EUR 7.9 billion, 4,300+ responses, 11 November 2026 agenda and draft articles) require official source verification before use. The consent gap in §5 also remains NO_DATA.
 
-## Correcciones obligatorias aplicadas al manifiesto
+## Corrections to the historical manifesto
 
-1. La ley SCRUB se atribuye a `babel/registry/governance.md` + `guardrails.py`, no a `frontera.py`.
-2. `study/13-adversarial.md` eliminado (no existe; los negativos adversariales publicados viven en `h9-readability-20261016` y `redteam-20261020`).
-3. Ruta de receipts corregida: `lab/benchmarks/redteam-20261020/`, no `~/.preceptoros/`.
-4. Etiquetas del clasificador declaradas en español: SI/NO/CUANDO/NO_DATA.
-5. Ámbito del techo 1,024 B declarado: recibos de buzon, no evidencia de benchmarks.
-6. Violación medida declarada: `study/13-rosetta.md` = 21,860 B > 16,384 B.
+1. Attribute SCRUB to Babel governance and `guardrails.py`, not `frontera.py`.
+2. Remove the nonexistent `study/13-adversarial.md` reference; published negative adversarial evidence is in `h9-readability-20261016` and `redteam-20261020`.
+3. Correct receipt location to `lab/benchmarks/redteam-20261020/`.
+4. Record the historical classifier labels accurately.
+5. Scope the 1,024 B limit to the receipt channel, not benchmark evidence.
+6. Preserve the 21,860 B observation; the former general source-file threshold is not a current law.
 
-## Licencia
+## License
 
 CC BY-SA 4.0, [LICENSE-PROSE](LICENSE-PROSE).

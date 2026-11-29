@@ -1,5 +1,8 @@
 # EL NORTE DEL MAPA VIVO
 
+> **Historical precedence note (2026-11-29):** this is the signed direction of 2026-10-23, not an override of later legislation. Current legislative precedence is defined in [Study legislation](../02-legislation.md). Historical game/runtime claims require fresh evidence before reuse.
+
+
 **Pieza**: proposals/NORTE_MAPA_VIVO_20261023.md · **Fecha**: 2026-10-23
 **STATUS**: FIRMO general del Soberano (orden directa del carbono, 2026-10-23).
 
