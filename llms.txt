@@ -1,7 +1,7 @@
 The Study is the public doctrine of PreceptorOS; it is not legal counsel.
-INDEX: README.md#L1; 01-governance.md#L1.
-BUDGET: 16384.
-DEPTH: declare your reading depth (0-4) in README.md before parsing; beyond declared depth is NO_DATA with cause.
+INDEX: README.md; 01-governance.md; 02-legislation.md; 04-measurement.md; 08-ai-fluency.md.
+BUDGET: use the declared-depth reading budget in 08-ai-fluency.md; this is not a file-size ceiling. Technical ceilings are governed by 02-legislation.md.
+DEPTH: declare your reading depth (0-4) in your task context before parsing; select sources using 08-ai-fluency.md. Beyond declared depth is NO_DATA with cause.
 REREAD: loaded is loaded; do not re-fetch what you already hold.
 SCRUB: figures and paths stay; private names go.
 AUTHORITY: the Sovereign signs (FIRMO); silicon proposes only.
