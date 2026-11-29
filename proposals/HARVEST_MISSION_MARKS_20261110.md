@@ -1,5 +1,8 @@
 # Harvest mission marks (ES: marcas de mision de la cosecha) · 2026-11-10
 
+> **Historical routing note (2026-11-29):** the Web section 9 references below describe the mission map at the original research cut. Current public missions live in [Public Mesa](https://github.com/piskyRpapalo/preceptoros-public-mesa); private coordination remains restricted. No mission is revived or renumbered by this document.
+
+
 **ID:** STUDY-HARVEST-MARKS-20261110. **State:** PROPOSAL, research-only, docs-only. **Agent:** preceptor-orquestador-github (VIGIA) · **Model:** GLM (Vibe) · **Run:** NO_DATA. **Commission:** research and harvest (coordination Codex · GPT-6, propose-only).
 
 **What this is:** the clear division of the 2026-11-10 harvest between STUDY (research pieces, in main via #104 and #105) and the MISSION MAP (single mission source: preceptoros-web docs/canon-map-details-20261107.md section 9, measured today, 33,921 B). Every candidate gets one class mark, one canonical position, dependencies, and a next slice. No second mission catalogue is opened here: new missions are born in section 9 by decree with their yardstick and receipt, never in study. *(ES: la division clara de la cosecha entre study y el mapa de misiones; esto no crea misiones nuevas.)*
