@@ -24,7 +24,7 @@ Depth 2 — coding a PR: depth 1 + AGENTS.md + study/05-contracts.md,
   exportar_contexto.py#L194. Once loaded, reuse; do not fetch again.
 Depth 3 — operating as a lane under commission: full study + the active
   commission in the Comando. Build, test and prepare reviewable changes within verified scope. An authorized executor may merge or deploy only through the destination's existing gates, with a verified exact-head decision or implemented bounded delegation; agents never issue the Sovereign's signature.
-  Under THE MARCH, stop the specific blocked or unsafe effect, report `NO_DATA(cause)`, and continue independent authorized work. Do not request repeated generic approval for in-scope operations already covered by an effective grant; an unavailable grant remains a blocker.
+  Under THE MARCH, stop the specific blocked or unsafe effect, report `NO_DATA(cause)`, and continue independent authorized work. Do not request repeated generic approval for in-scope operations already covered by an effective grant; an unavailable grant remains a blocker. Every reader must drive correction of obsolete contradictions through the canonical source's authorized writer and track closure. Blind-first accessibility requires an authenticated spoken decision path with zero mandatory owner navigation, clicking, typing, terminal use, code reading or identifier copying; agents perform permitted mechanical steps and report accessible evidence. An unsupported accessible authorization path is a blocker, not authority to bypass it.
 Depth 4 — specialist model on edge hardware: zero prose; process the
   < 1,024 B payload; return a receipt or NO_DATA with cause.
 Loaded is loaded: do not re-fetch what you already hold.
